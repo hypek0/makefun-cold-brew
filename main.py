@@ -1,6 +1,6 @@
 import os
 
-LINE = "80g coarse coffee + 640g cold water (1:8); stir 10s, steep 12h at room temp, filter twice, dilute 1:1 over ice. Secret: wet the filter first, never squeeze grounds."
+LINE = "Coffee cubes, not ice: 80g coarse coffee + 640g cold water (1:8), stir 10s, steep 12h, filter twice, never squeeze. Freeze half; dilute 1:1 over cubes. Pinch salt cuts bitterness."
 
 
 def main():

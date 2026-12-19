@@ -4,7 +4,7 @@
 
 # The 3-Minute Barista Cold Brew
 
-A complete cold brew recipe in one line: 80g coarse coffee to 640g cold water, a 12-hour steep, a double filter, then diluted 1:1 over ice.
+This version starts with 80g of coarse grounds in 640g of cold water, a 1:8 ratio, left alone for 12 hours before straining. A tiny pinch of salt takes the edge off any harshness, and part of the finished brew is frozen into cubes for serving, so the glass stays full-flavoured as they melt rather than gradually thinning out.
 
 Two details carry it: wet the filter first so it cannot steal the first pour, and never squeeze the grounds — that restraint is what keeps bitterness out of the cup.
 
